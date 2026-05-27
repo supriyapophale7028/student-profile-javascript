@@ -1,0 +1,78 @@
+input::placeholder{
+    color: black;
+   
+}
+
+input{
+     height: 40px;
+    width: 180px;
+    
+   
+}
+.form{
+    display: flex;
+    justify-content: center;
+}
+
+.form-input{
+display: flex;
+flex-direction: column;
+gap: 10px;
+align-items: center;
+
+}
+
+#select{
+   height: 40px;
+    width: 180px;
+} 
+.btn{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+} 
+
+#btn-1{
+    height: 40px;
+    width: 130px;
+}
+h1,h4{
+    text-align: center;
+    color: blueviolet;
+}
+
+#msg{
+    text-align: center;
+    color: green;
+   
+}
+
+.show-profile{
+    text-align: center;
+   height: 200px;
+   width: 300px;
+
+  
+   flex-direction: column;
+   align-items: center;
+}
+.logo{
+    height: 100px;
+    width: 100px;
+}
+
+#btn-1{
+    height: 30px;
+    width: 130px;
+    background-color: blue;
+    border-radius: 5px;
+    color: white;
+}
+
+#btn-2{
+    height: 30px;
+    width: 130px;
+    background-color: blue;
+    border-radius: 5px;
+    color: white;
+}
